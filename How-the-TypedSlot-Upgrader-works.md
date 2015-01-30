@@ -12,4 +12,4 @@ If it can determine that that method is called on a Presenter then it knows that
 
 In a small number of cases if it can't determine whether the method is part of a Presenters API it then prompts the user to confirm that the first parameter is a slot.  (This should barely every happen, but there is some room for improvement in detecting if the call is made on a Presenter. It can never be 100% perfect because the tool has no knowledge of dependencies.)
 
-Once it's found all the slots it rewrites them to use Slot<Presenter<?>> instead of Objects.
+Once it's found all the slots it rewrites them to use `Slot<Presenter<?>>` instead of Objects.
